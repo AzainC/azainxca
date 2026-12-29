@@ -1,34 +1,11 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Azain Akil — Digital Designer & Developer",
-  description: "Azain Akil, independent digital designer and developer. High-end custom websites and interfaces, designed with intention and built with precision.",
+  metadataBase: new URL("https://azain.netlify.app"),
+  title: "Azain Akil — Designer & Developer",
+  description: "Independent UAE-based designer and developer. Explore interactive business tools, digital products and independent website concepts.",
+  alternates: { canonical: "/" },
+  openGraph:{title:"Azain Akil — Designer & Developer",description:"Thoughtful design. Working interfaces. Explore interactive business tools and website concepts.",type:"website",url:"https://azain.netlify.app",images:[{url:"/social-preview.png",width:1200,height:630,alt:"Azain Akil — Thoughtful design. Working interfaces."}]},
+  twitter:{card:"summary_large_image",title:"Azain Akil — Designer & Developer",description:"Interactive business tools and independent website concepts.",images:["/social-preview.png"]}
 };
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
-  );
-}
+export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body>{children}</body></html>}
