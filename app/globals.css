@@ -60,3 +60,14 @@
 /* Distinct polish for existing concepts */
 .demo-shell-nav,.demo-bar{position:relative;z-index:2}.estate-hero{background:#e8e0d1}.estate-hero-text{align-self:center}.estate-hero h1{font-family:Georgia,serif}.estate-photo{border-radius:0 0 0 45%}.estate-property{border:1px solid #c9c1b1}.estate-property-art button{min-width:44px;min-height:44px}.estate-search button[aria-pressed=true]{outline:2px solid currentColor}.clinic-hero{background:#e9ded7}.clinic-hero>div:first-child{align-self:center}.clinic-image{border-radius:180px 180px 0 0;overflow:hidden;margin:16px 24px 16px 0}.clinic-hero h1{font-family:Georgia,serif}.clinic-booking{border-radius:12px;box-shadow:0 14px 32px #6b4a2815}.clinic-choice,.clinic-date button{min-height:44px}.agency-hero{background:#151515;color:#fff}.agency-hero h1{text-transform:uppercase;font-weight:900}.agency-hero .agency-image{margin:0;border-radius:0}.agency-case-tabs button{min-height:44px}.agency-case-display{border-radius:0}.atelier-demo .atelier-hero{background:#d8c7ae}.atelier-demo .atelier-hero figure img{border-radius:0}.ops-demo .ops-panel{border-radius:5px}.ops-demo .ops-metrics>div{border-radius:4px}.ops-demo .adjust button{min-width:36px;min-height:36px}
 @media(max-width:650px){.clinic-image{margin:0 20px 28px;border-radius:145px 145px 0 0}.estate-photo{border-radius:0}.agency-hero h1{font-size:clamp(65px,18vw,115px)}.demo-bar{flex-wrap:wrap;gap:8px}.estate-search button,.estate-search select,.ops-controls button,.ops-controls select{min-height:44px}.ops-metrics{grid-template-columns:1fr}.ops-metrics>div{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4px}.ops-metrics>div b{text-align:right}.ops-metrics>div p{grid-column:1/-1}.atelier-demo .atelier-hero{padding:35px 20px}.atelier-nav{padding:18px 20px}.atelier-demo .atelier-hero h1{font-size:clamp(52px,13vw,80px)}}
+/* Final visual review corrections */
+.estate-photo{border-radius:0 0 48px 0}.estate-photo>div{padding-right:24px}
+.agency-hero h1{letter-spacing:-.065em;line-height:.91}
+.business-intro h1{font-size:clamp(52px,6.7vw,94px)}
+.business-intro{padding-top:38px;padding-bottom:28px}
+.food-menu article{grid-template-columns:minmax(0,1fr) 48px}
+.food-menu article .food-index{display:none}
+.business-records article>div{min-width:0;overflow-wrap:anywhere}
+.business-panel p{overflow-wrap:anywhere}
+.agency-demo form .demo-form-note{margin:8px 0 12px;font-size:13px;color:#e1e1d9;line-height:1.5}
+@media(max-width:680px){.estate-photo{border-radius:0}.estate-photo>div{padding-right:0}.business-intro h1{font-size:clamp(47px,10.5vw,70px)}.business-intro{padding-top:28px}.food-menu article{grid-template-columns:minmax(0,1fr) 42px}.portfolio-hero h1{overflow-wrap:normal}.art-dates{gap:2px}.art-dates i{padding:4px 1px}.invoice-summary h2{overflow-wrap:anywhere}}
