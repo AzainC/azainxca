@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "azainxc",
-  description: "Portfolio of Azainxc",
+  title: "Azain Akil — Independent Web Designer & Developer",
+  description: "Selected work by Azain Akil, UAE-based web designer and developer. Refined websites, ecommerce, and digital products.",
 };
 
 export default function RootLayout({
