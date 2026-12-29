@@ -11,7 +11,7 @@
   "dependencies": {
     "@netlify/plugin-nextjs": "^5.11.1",
     "my-next-app": "file:",
-    "next": "15.3.2",
+    "next": "15.5.31",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "smoothscroll-polyfill": "^0.4.4"
